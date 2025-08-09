@@ -1,0 +1,48 @@
+{
+  "query": "What is quantum entanglement and how does it work?",
+  "method": "classical_fallback",
+  "selected_snippets": [
+    {
+      "text": "== Engineering applications of neuroscience ==\n\n\n=== Neuromorphic computer chips ===\nNeuromorphic engineering is a branch of neuroscience that deals with creating functional physical models of neurons for the purposes of useful computation. The emergent computational properties of neuromorphic computers are fundamentally different from conventional computers in the sense that they are complex systems, and that the computational components are interrelated with no central processor. One example of such a computer is the SpiNNaker supercomputer.",
+      "source": "wikipedia: Neuroscience",
+      "topic": "neuroscience",
+      "snippet_id": 2438
+    },
+    {
+      "text": "Solar ovens and furnaces in ancient China, India, Egypt, and Persia. Solar energy applications for traditional agricultural processing (drying), engineering material properties (solar curing of pottery and ceramics), and ancient health practices (natural disinfection by solar radiation). Long-distance gravitational water flow control in ancient qanat technology for water transport and supply.",
+      "source": "wikipedia: Renewable energy",
+      "topic": "renewable energy",
+      "snippet_id": 1673
+    },
+    {
+      "text": "These inherited biases become especially critical when the ANNs are integrated into real-world scenarios where the training data may be imbalanced due to the scarcity of data for a specific race, gender or other attribute. This imbalance can result in the model having inadequate representation and understanding of underrepresented groups, leading to discriminatory outcomes that exacerbate societal inequalities, especially in applications like facial recognition, hiring processes, and law enforcement. For example, in 2018, Amazon had to scrap a recruiting tool because the model favored men over women for jobs in software engineering due to the higher number of male workers in the field.",
+      "source": "wikipedia: Neural network (machine learning)",
+      "topic": "machine learning",
+      "snippet_id": 531
+    },
+    {
+      "text": "Coaxial Electrical Circuits for Interference-Free Measurements. Electrical Measurement Series 13. Stevenage: The Institution of Engineering and Technology (IET).",
+      "source": "wikipedia: Superconducting quantum computing",
+      "topic": "quantum computing",
+      "snippet_id": 127
+    },
+    {
+      "text": "Although the random emergence of mutations alone provides the basis for genetic variation across all organic life, this force must be taken in consideration alongside all evolutionary forces at play. Spontaneous de novo mutations as cataclysmic events of speciation depend on factors introduced by natural selection, genetic flow, and genetic drift. For example, smaller populations with heavy mutational input (high rates of mutation) are prone to increases of genetic variation which lead to speciation in future generations.",
+      "source": "wikipedia: Mutation",
+      "topic": "genetics",
+      "snippet_id": 1448
+    }
+  ],
+  "selected_indices": [
+    2438,
+    1673,
+    531,
+    127,
+    1448
+  ],
+  "num_selected": 5,
+  "relevance_score": 3.7362849898965083,
+  "redundancy_penalty": 0.25773891247808933,
+  "total_cost": -3.478546077418419,
+  "error": "Quantum optimization failed, used classical fallback"
+}
